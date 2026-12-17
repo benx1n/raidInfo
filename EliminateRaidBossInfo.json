@@ -1505,7 +1505,8 @@
   {
     "SeasonIndexes": {
       "3": 0,
-      "17": 0
+      "17": 0,
+      "28": 0
     },
     "Difficulties": [
       {
@@ -1600,7 +1601,8 @@
   {
     "SeasonIndexes": {
       "3": 1,
-      "17": 1
+      "17": 1,
+      "28": 1
     },
     "Difficulties": [
       {
@@ -1695,7 +1697,8 @@
   {
     "SeasonIndexes": {
       "3": 2,
-      "17": 2
+      "17": 2,
+      "28": 2
     },
     "Difficulties": [
       {
@@ -6268,7 +6271,7 @@
         "BulletType": "Mystic"
       },
       {
-        "IsOpen": false,
+        "IsOpen": true,
         "Id": 2111107,
         "Difficulty": "Torment",
         "DefaultClearScore": 12200000,
@@ -6360,7 +6363,7 @@
         "BulletType": "Mystic"
       },
       {
-        "IsOpen": false,
+        "IsOpen": true,
         "Id": 2111207,
         "Difficulty": "Torment",
         "DefaultClearScore": 12200000,

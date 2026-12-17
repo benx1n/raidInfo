@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "server": "CN",
-  "sourceVersion": "v3.0.2-202611251431",
-  "catalogSha256": "c3e3a5f1b60e47927e46229039d858235c1600b364115a667707b02da15f7977",
+  "sourceVersion": "v3.0.2-202612101513",
+  "catalogSha256": "7918cd5eaaec25eee5fdf590421c7928d75a948d4abc8ae43b3ddcf8e7afb631",
   "generatorSha256": "9f5c8fd01f50fa946bd5990def0c4f3960e2e26d0dc70321134b8c1e095ec497"
 }
